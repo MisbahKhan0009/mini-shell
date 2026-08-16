@@ -1,0 +1,11 @@
+obj/
+bin/
+*.o
+*.d
+*.swp
+.DS_Store
+
+# Test-generated files
+out.txt
+append.txt
+input.txt
